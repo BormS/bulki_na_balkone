@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "code": "buns",
+      "name": "🥐 Булочки",
+      "sort_order": 1,
+      "items": [
+        {
+          "code": "cinnamon_roll",
+          "name": "Булочка с корицей",
+          "description": "Классическая булочка с корицей и кремовой глазурью",
+          "price": 250,
+          "sort_order": 1
+        },
+        {
+          "code": "vanilla_bun",
+          "name": "Ванильная булочка",
+          "description": "Нежная булочка с ванильным заварным кремом",
+          "price": 220,
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "code": "bread",
+      "name": "🍞 Хлеб",
+      "sort_order": 2,
+      "items": [
+        {
+          "code": "sourdough",
+          "name": "Хлеб на закваске",
+          "description": "Ремесленный хлеб на закваске, ~700 г",
+          "price": 350,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "code": "cookies",
+      "name": "🍪 Печенье",
+      "sort_order": 3,
+      "items": [
+        {
+          "code": "oatmeal_cookie",
+          "name": "Овсяное печенье",
+          "description": "Упаковка 6 шт.",
+          "price": 180,
+          "sort_order": 1
+        }
+      ]
+    }
+  ]
+}

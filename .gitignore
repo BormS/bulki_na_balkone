@@ -1,0 +1,16 @@
+# Секреты и локальные настройки
+.env
+
+# База данных SQLite (создаётся автоматически при первом запуске)
+data/*.db
+data/*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
